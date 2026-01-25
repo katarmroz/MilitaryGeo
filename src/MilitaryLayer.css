@@ -1,0 +1,39 @@
+/* MilitaryLayer.css */
+
+.loader-overlay {
+    position: fixed; top: 0; left: 0; width: 100vw; height: 100vh;
+    background: rgba(0,0,0,0.5); z-index: 99999; display: flex;
+    align-items: center; justify-content: center; color: white;
+    font-size: 24px; font-weight: bold;
+}
+
+.type-panel {
+    position: absolute; top: 10px; left: 44px; z-index: 9999;
+    background: rgba(255,255,255,0.95); padding: 0 10px;
+    border-radius: 0 12px 12px 0; box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+    width: "auto"; height: 64px; 
+}
+
+.legend-panel {
+    position: fixed; bottom: 20px; left: 20px; z-index: 1000;
+    background-color: white; padding: 15px 20px; border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15); min-width: 250px;
+    color: #2c3e50; font-size: 18px; line-height: 1.6;
+}
+
+.style-panel {
+    position: fixed; bottom: 20px; right: 20px; z-index: 1000;
+    background-color: white; padding: 15px 20px; border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15); width: 260px;
+    display: flex; flex-direction: column; gap: 10px; /* Separacja suwaków */
+    color: #2c3e50;
+}
+
+.military-button {
+    margin: 2px; padding: 6px 10px; border-radius: 6px; border: 1px solid #555;
+    background: white; color: black; cursor: pointer; transition: all 0.2s;
+}
+
+.military-button.active {
+    background: #2c3e50; color: #fff;
+}
